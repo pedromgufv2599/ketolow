@@ -236,7 +236,7 @@ footer .small{border-top:1px solid rgba(255,255,255,.14);margin-top:40px;padding
       </ul>
       <p style="font-size:13px;margin-top:14px;color:#A9AB98">Porção de 24 g. Imagens ilustrativas.</p>
     </div>
-    <video id="raiox" src="img/lupa_leite.mp4" poster="img/lupa_leite.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo: o pacote de doce de leite KetoLow, frente e verso, e uma lupa lendo a tabela nutricional linha por linha"></video>
+    <video id="raiox" src="img/lupa_leite.mp4" poster="img/lupa_leite.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo: o pacote de doce de leite KetoLow, frente e verso, e a câmera aproximando na tabela nutricional, linha por linha"></video>
   </div>
 </section>
 
@@ -372,7 +372,7 @@ const v=document.getElementById('raiox'),sec=document.getElementById('embalagem'
 sec.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{const d=D[b.dataset.s];
 sec.querySelectorAll('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
 sec.querySelector('[data-k=carb]').textContent=d[1];sec.querySelector('[data-k=kcal]').textContent=d[2];sec.querySelector('[data-k=pol]').textContent=d[3];
-v.poster='img/'+d[5];v.src='img/'+d[4];v.setAttribute('aria-label','Vídeo: o pacote de '+d[0].toLowerCase()+' KetoLow, frente e verso, e uma lupa lendo a tabela nutricional linha por linha');const p=v.play();if(p)p.catch(()=>{});}));})();
+v.poster='img/'+d[5];v.src='img/'+d[4];v.setAttribute('aria-label','Vídeo: o pacote de '+d[0].toLowerCase()+' KetoLow, frente e verso, e a câmera aproximando na tabela nutricional, linha por linha');const p=v.play();if(p)p.catch(()=>{});}));})();
 </script>
 </body>
 </html>
